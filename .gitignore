@@ -1,0 +1,10 @@
+models
+venv/
+__pycache__/    
+*.pyc
+.DS_Store
+.env
+logs/
+data/
+*.sqlite3
+*.log   
